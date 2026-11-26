@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "day.muhurat/muhurat",
+  "title": "Muhurat by Devalok",
+  "description": "Vedic muhurta and panchang timing computed from astronomy: Rahu Kaal, tithi, hora, eclipses.",
+  "version": "1.30.0",
+  "websiteUrl": "https://muhurat.day",
+  "repository": {
+    "url": "https://github.com/devalok-design/muhurat-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://muhurat.day/mcp"
+    }
+  ]
+}

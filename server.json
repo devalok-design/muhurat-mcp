@@ -3,8 +3,24 @@
   "name": "day.muhurat/muhurat",
   "title": "Muhurat by Devalok",
   "description": "Vedic muhurta and panchang timing computed from astronomy: Rahu Kaal, tithi, hora, eclipses.",
-  "version": "2.88.0",
+  "version": "2.89.0",
   "websiteUrl": "https://muhurat.day",
+  "icons": [
+    {
+      "src": "https://muhurat.day/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://muhurat.day/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/devalok-design/muhurat-mcp",
     "source": "github"
